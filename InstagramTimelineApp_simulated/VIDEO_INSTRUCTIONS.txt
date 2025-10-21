@@ -1,0 +1,7 @@
+Graba un video mostrando:
+1. La app arrancando.
+2. El menú y la pantalla para seleccionar usuario.
+3. El timeline con fotos simuladas.
+4. Breve explicación de la estructura del proyecto (Retrofit, GSON, MVP).
+
+Sube el video a YouTube y pega el enlace en la entrega.
